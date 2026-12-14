@@ -9,3 +9,9 @@
 .externalNativeBuild
 
 /.idea/caches/
+/app/release/
+*.jks
+*.keystore
+/keystore.properties
+/.idea/modules.xml
+/.idea/modules/
